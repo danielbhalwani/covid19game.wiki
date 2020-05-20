@@ -1,0 +1,1 @@
+everything is currently fully completed but my html games. Hopefully I can use the references I found before to guide me into creating a great website!
