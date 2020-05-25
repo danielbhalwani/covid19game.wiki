@@ -1,0 +1,1 @@
+I finally finished my project and am happy with my final progress. I think that in general I could have done more for my game, but my pong game certainly captures what I intended it to. I think that having a game on the website will make it more memorable.
